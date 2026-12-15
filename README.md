@@ -19,6 +19,6 @@ An end-to-end data engineering, feature selection, predictive modeling, and stat
 * `Decision_Log.md` — Full documentation of methodological safeguards and rejected alternatives.
 
 ## Team — ORBITAL PULSE
-* **Ahmed Emad El-Din Ahmed** (`931260023`)
-* **Alaa Nasser Gamal Abbas** (`931240039`)
-* **Ehdaa Mohamed Ali El-Sayed Ahmed** (`931240056`)
+* **Ahmed Emad El-Din Ahmed** 
+* **Alaa Nasser Gamal Abbas** 
+* **Ehdaa Mohamed Ali El-Sayed Ahmed** 
