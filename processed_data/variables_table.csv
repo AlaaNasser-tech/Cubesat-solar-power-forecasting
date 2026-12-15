@@ -1,0 +1,38 @@
+variable,source,dtype,unit_guess,status
+timestamp,satellite,str,UTC datetime,used
+v_in_0,satellite,float64,V (check scaling),checked (see voltage_consistency.csv); not merged
+c_in_0,satellite,float64,verify manually,checked (see voltage_consistency.csv); not merged
+v_in_1,satellite,float64,V (check scaling),checked (see voltage_consistency.csv); not merged
+c_in_1,satellite,float64,verify manually,checked (see voltage_consistency.csv); not merged
+Panel1_Voltage_V,satellite,float64,V,used
+Panel1_Current_A,satellite,float64,A,used
+Panel1_Power_W,satellite,float64,W,used
+Panel2_Voltage_V,satellite,float64,V,used
+Panel2_Current_A,satellite,float64,A,used
+Panel2_Power_W,satellite,float64,W,used
+Total_Solar_Power_W,satellite,float64,W,used
+time (yyyy-MM-dd'T'HH:mm:ss'Z'),space_weather,str,yyyy-MM-dd'T'HH:mm:ss'Z',used as timestamp
+P1 (Protons/cm^2 - s^-1 - sr),space_weather,float64,Protons/cm^2 - s^-1 - sr,used
+P5 (Protons/cm^2 - s^-1 - sr),space_weather,float64,Protons/cm^2 - s^-1 - sr,used
+P10 (Protons/cm^2 - s^-1 - sr),space_weather,float64,Protons/cm^2 - s^-1 - sr,used
+P30 (Protons/cm^2 - s^-1 - sr),space_weather,float64,Protons/cm^2 - s^-1 - sr,used
+P50 (Protons/cm^2 - s^-1 - sr),space_weather,float64,Protons/cm^2 - s^-1 - sr,used
+P100 (Protons/cm^2 - s^-1 - sr),space_weather,float64,Protons/cm^2 - s^-1 - sr,used
+E_8 (Electrons/cm^2 - s^-1 - sr),space_weather,float64,Electrons/cm^2 - s^-1 - sr,dropped (100% missing)
+E2_0 (Electrons/cm^2 - s^-1 - sr),space_weather,float64,Electrons/cm^2 - s^-1 - sr,used
+E4_0 (Electrons/cm^2 - s^-1 - sr),space_weather,float64,Electrons/cm^2 - s^-1 - sr,dropped (100% missing)
+Proton density (particles/cm³),space_weather,float64,particles/cm³,used
+Proton Temp (Kelvin),space_weather,float64,Kelvin,used
+SW_density (p/cc),space_weather,float64,p/cc,used
+SW_speed (km/s),space_weather,float64,km/s,used
+SW_temperature (K),space_weather,float64,K,used
+AE,space_weather,float64,verify manually,used
+AL,space_weather,float64,verify manually,used
+AU,space_weather,float64,verify manually,used
+SYM_D,space_weather,float64,nT,used
+SYM_H,space_weather,float64,nT,used
+ASY_D,space_weather,float64,nT,used
+ASY_H,space_weather,float64,nT,used
+BGSEc._1 (nT),space_weather,float64,nT,used
+BGSEc._2 (nT),space_weather,float64,nT,used
+BGSEc._3 (nT),space_weather,float64,nT,used

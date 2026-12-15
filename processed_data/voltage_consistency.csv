@@ -1,0 +1,6 @@
+check,result
+v_in_0/Panel1_Voltage_V,"CONSTANT scale factor = 1000.0 (unit/scaling difference, same information)"
+v_in_1/Panel2_Voltage_V,"CONSTANT scale factor = 1000.0 (unit/scaling difference, same information)"
+|P1 - V1*I1|,"max=4.68875e-09, mean=1.00438e-09"
+|P2 - V2*I2|,"max=4.63582e-09, mean=1.02234e-09"
+|(P1+P2) - Total|,"max=1e-09, mean=1.27482e-10"

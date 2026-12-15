@@ -1,0 +1,25 @@
+comparison,variable,ref_mean,test_mean,delta_pct,cohens_d,MWU_p,CI_low_pct,CI_high_pct,within_margin
+Strong storm vs all quiet,Total_Solar_Power_W,4.4248,4.4374,0.29,0.04,0.5582636156641276,-0.57,1.14,True
+Strong storm vs all quiet,Panel1_Power_W,2.4007,2.4224,0.91,0.089,0.23787180213347836,-0.31,2.09,False
+Strong storm vs all quiet,Panel2_Power_W,2.0241,2.015,-0.45,-0.043,0.5521929591941268,-1.83,0.94,True
+Strong storm vs all quiet,Panel1_Voltage_V,7.9977,8.0104,0.16,0.125,0.0612255788547485,0.02,0.3,True
+Strong storm vs all quiet,Panel1_Current_A,0.3002,0.3025,0.77,0.076,0.3760260183705235,-0.46,2.0,True
+Strong storm vs all quiet,Panel2_Voltage_V,8.0964,8.0983,0.02,0.018,0.8942385527752237,-0.12,0.17,True
+Strong storm vs all quiet,Panel2_Current_A,0.25,0.2489,-0.45,-0.043,0.57770826631453,-1.85,0.98,True
+Strong storm vs all quiet,P2_over_P1,0.852,0.8409,-1.3,-0.087,0.15727213872998141,-3.25,0.7,False
+Strong storm vs quiet +-3 days,Total_Solar_Power_W,4.42,4.4374,0.39,0.055,0.41373660720767036,-0.73,1.38,True
+Strong storm vs quiet +-3 days,Panel1_Power_W,2.3948,2.4224,1.15,0.114,0.15538076367523312,-0.33,2.57,False
+Strong storm vs quiet +-3 days,Panel2_Power_W,2.0252,2.015,-0.5,-0.049,0.45173317636939003,-1.89,1.08,True
+Strong storm vs quiet +-3 days,Panel1_Voltage_V,7.9995,8.0104,0.14,0.108,0.12908849597267508,-0.03,0.3,True
+Strong storm vs quiet +-3 days,Panel1_Current_A,0.2994,0.3025,1.03,0.102,0.25030300334026734,-0.46,2.46,False
+Strong storm vs quiet +-3 days,Panel2_Voltage_V,8.1005,8.0983,-0.03,-0.023,0.4074320530069113,-0.2,0.14,True
+Strong storm vs quiet +-3 days,Panel2_Current_A,0.25,0.2489,-0.45,-0.044,0.5026136809872388,-1.87,1.15,True
+Strong storm vs quiet +-3 days,P2_over_P1,0.8546,0.8409,-1.6,-0.108,0.10875125737122768,-3.66,0.57,False
+Moderate vs all quiet,Total_Solar_Power_W,4.4248,4.4239,-0.02,-0.003,0.9677059032385953,-0.51,0.44,True
+Moderate vs all quiet,Panel1_Power_W,2.4007,2.3995,-0.05,-0.005,0.9567035851874952,-0.73,0.64,True
+Moderate vs all quiet,Panel2_Power_W,2.0241,2.0244,0.01,0.001,0.9191696371106567,-0.69,0.7,True
+Moderate vs all quiet,Panel1_Voltage_V,7.9977,8.0019,0.05,0.041,0.4069948076160135,-0.03,0.14,True
+Moderate vs all quiet,Panel1_Current_A,0.3002,0.2999,-0.1,-0.01,0.9595063608856407,-0.78,0.57,True
+Moderate vs all quiet,Panel2_Voltage_V,8.0964,8.1017,0.07,0.053,0.2108346107686554,-0.01,0.14,True
+Moderate vs all quiet,Panel2_Current_A,0.25,0.2499,-0.06,-0.006,0.9574703305888368,-0.74,0.6,True
+Moderate vs all quiet,P2_over_P1,0.852,0.8525,0.05,0.004,0.7275826114921398,-0.96,1.0,True

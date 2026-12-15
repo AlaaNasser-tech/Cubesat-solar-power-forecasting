@@ -1,0 +1,4 @@
+Dataset,Rows,Columns,Missing_or_Sentinel_Cells,Sampling_Resolution
+Satellite Telemetry (Raw),38876,12,0,1 minute (regular)
+Space Weather (Raw),8641,25,24848,5 minutes (868 NaT rows)
+Integrated & Cleaned (Final),7766,32,0,"5 minutes (UTC aligned, gaps documented)"

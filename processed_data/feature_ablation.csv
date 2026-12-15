@@ -1,0 +1,8 @@
+feature_set,n_features,Val_MAE_HistGBDT_W,Val_MAE_Ridge_W,HistGBDT_fit_s
+Orbit + time only,4,0.3236,0.7112,0.485
+All candidates,40,0.3267,0.511,1.04
+Top 10 by MI,10,0.3277,0.5082,0.548
+Top 5 by MI,5,0.3301,0.5259,0.511
+Selected set,17,0.3309,0.5068,0.609
+Selected without space weather,14,0.3365,0.5075,0.598
+Power lags/rolling only,10,0.4309,0.5203,0.61
